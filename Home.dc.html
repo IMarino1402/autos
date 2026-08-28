@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veloz Autos — Autos, SUVs y repuestos con financiación</title>
+<meta name="description" content="Comprá y vendé autos nuevos, usados y repuestos con financiación y garantía en Veloz Autos. Sedanes, SUVs, pickups y más.">
+<meta name="theme-color" content="#416180">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Veloz Autos">
+<meta property="og:title" content="Veloz Autos — Autos, SUVs y repuestos con financiación">
+<meta property="og:description" content="Comprá y vendé autos nuevos, usados y repuestos con financiación y garantía en Veloz Autos.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Toyota_COROLLA_G_%28DBA-NZE121%29_front.jpg/1280px-Toyota_COROLLA_G_%28DBA-NZE121%29_front.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23416180'/%3E%3Ctext x='16' y='23' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='20' fill='%23f2f2f3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -15,7 +25,11 @@
     a { color: var(--color-accent-700); text-decoration: none; }
     a:hover { color: var(--color-accent-900); }
     ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
-    @media (max-width: 1000px) { #header-search, #header-nav { display: none !important; } }
+    @media (max-width: 1000px) {
+      #header-search, #header-nav { display: none !important; }
+      #mobile-menu-btn { display: flex !important; }
+      #mobile-menu-toggle:checked ~ #mobile-panel { display: flex !important; }
+    }
     @media (max-width: 1100px) { #veh-grid { grid-template-columns: repeat(2,1fr) !important; } #parts-grid { grid-template-columns: repeat(3,1fr) !important; } #cat-grid { grid-template-columns: repeat(3,1fr) !important; } }
     @media (max-width: 860px) { #cat-grid { grid-template-columns: repeat(2,1fr) !important; } #veh-grid { grid-template-columns: 1fr !important; } #parts-grid { grid-template-columns: repeat(2,1fr) !important; } #adv-grid { grid-template-columns: repeat(2,1fr) !important; } #test-grid { grid-template-columns: 1fr !important; } #footer-grid { grid-template-columns: 1fr 1fr !important; } section, header > div, footer > div { padding-left: 24px !important; padding-right: 24px !important; } }
     @media (max-width: 560px) { #footer-grid { grid-template-columns: 1fr !important; } #adv-grid { grid-template-columns: 1fr !important; } }
@@ -27,6 +41,7 @@
 
   <!-- HEADER -->
   <header style="position:sticky;top:0;z-index:50;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+    <input type="checkbox" id="mobile-menu-toggle" style="display:none">
     <div id="header-row" style="max-width:1440px;margin:0 auto;padding:0 48px;height:72px;display:flex;align-items:center;gap:32px">
       <a href="Home.dc.html" class="nav-brand" style="text-transform:uppercase;letter-spacing:0.02em;flex-shrink:0">Veloz<span style="color:var(--color-accent-700)">Autos</span></a>
 
@@ -40,7 +55,7 @@
         </a>
         <a href="Catalogo.dc.html" style="color:inherit">Vehículos</a>
         <a href="#repuestos" style="color:inherit">Repuestos</a>
-        <a href="#" style="color:inherit">Financiación</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
       </nav>
 
       <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
@@ -56,7 +71,19 @@
         <button class="btn btn-icon" aria-label="Perfil">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>
         </button>
+        <label for="mobile-menu-toggle" id="mobile-menu-btn" class="btn btn-icon" aria-label="Menú" style="display:none;cursor:pointer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </label>
       </div>
+    </div>
+    <div id="mobile-panel" style="display:none;flex-direction:column;gap:18px;padding:20px 24px 28px;border-top:1px solid var(--color-divider)">
+      <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px">
+      <nav style="display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:600;color:var(--color-text)">
+        <a href="Catalogo.dc.html" style="color:inherit">Categorías</a>
+        <a href="Catalogo.dc.html" style="color:inherit">Vehículos</a>
+        <a href="#repuestos" style="color:inherit">Repuestos</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
+      </nav>
     </div>
   </header>
 
@@ -307,7 +334,7 @@
           <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Corolla, Yaris</div>
           <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 68</div>
           <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
-          <button class="btn btn-secondary btn-block">Consultar</button>
+          <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Pastillas%20de%20freno%20delanteras%20(US%24%2068)." target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
 
@@ -321,7 +348,7 @@
           <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Gol, Voyage</div>
           <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 210</div>
           <span class="tag tag-neutral" style="margin-bottom:14px">Últimas unidades</span>
-          <button class="btn btn-secondary btn-block">Consultar</button>
+          <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Kit%20de%20embrague%20completo%20(US%24%20210)." target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
 
@@ -335,7 +362,7 @@
           <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Onix, Prisma</div>
           <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 145</div>
           <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
-          <button class="btn btn-secondary btn-block">Consultar</button>
+          <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Amortiguadores%20delanteros%20-%20par%20(US%24%20145)." target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
 
@@ -349,7 +376,7 @@
           <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con la mayoría de modelos</div>
           <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 92</div>
           <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
-          <button class="btn btn-secondary btn-block">Consultar</button>
+          <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Bater%C3%ADa%2012V%2060Ah%20(US%24%2092)." target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
 
@@ -363,7 +390,7 @@
           <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Ka, Fiesta</div>
           <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 24</div>
           <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
-          <button class="btn btn-secondary btn-block">Consultar</button>
+          <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Filtro%20de%20aire%20de%20motor%20(US%24%2024)." target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
 
@@ -471,11 +498,11 @@
         <div>
           <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Ayuda</div>
           <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
+            <a href="Ayuda.dc.html#faq" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
+            <a href="Financiacion.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
+            <a href="Ayuda.dc.html#garantias" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
+            <a href="Ayuda.dc.html#envios" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
+            <a href="Ayuda.dc.html#terminos" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
           </div>
         </div>
 

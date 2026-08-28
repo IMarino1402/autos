@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehículos en venta — Veloz Autos</title>
+<meta name="description" content="Explorá nuestro catálogo de autos nuevos y usados: sedanes, SUVs, pickups y más, con financiación disponible.">
+<meta name="theme-color" content="#416180">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Veloz Autos">
+<meta property="og:title" content="Vehículos en venta — Veloz Autos">
+<meta property="og:description" content="Explorá nuestro catálogo de autos nuevos y usados, con financiación disponible.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Toyota_COROLLA_G_%28DBA-NZE121%29_front.jpg/1280px-Toyota_COROLLA_G_%28DBA-NZE121%29_front.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23416180'/%3E%3Ctext x='16' y='23' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='20' fill='%23f2f2f3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -14,7 +24,11 @@
     * { box-sizing: border-box; }
     a { color: var(--color-accent-700); text-decoration: none; }
     a:hover { color: var(--color-accent-900); }
-    @media (max-width: 1000px) { #header-search, #header-nav { display: none !important; } }
+    @media (max-width: 1000px) {
+      #header-search, #header-nav { display: none !important; }
+      #mobile-menu-btn { display: flex !important; }
+      #mobile-menu-toggle:checked ~ #mobile-panel { display: flex !important; }
+    }
     @media (max-width: 1100px) { #cat-veh-grid { grid-template-columns: repeat(2,1fr) !important; } }
     @media (max-width: 860px) { #catalogo-layout { grid-template-columns: 1fr !important; } #cat-veh-grid { grid-template-columns: 1fr !important; } #footer-grid { grid-template-columns: 1fr 1fr !important; } section, header > div, footer > div { padding-left: 24px !important; padding-right: 24px !important; } }
     @media (max-width: 560px) { #footer-grid { grid-template-columns: 1fr !important; } }
@@ -26,18 +40,19 @@
 
   <!-- HEADER -->
   <header style="position:sticky;top:0;z-index:50;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+    <input type="checkbox" id="mobile-menu-toggle" style="display:none">
     <div id="header-row" style="max-width:1440px;margin:0 auto;padding:0 48px;height:72px;display:flex;align-items:center;gap:32px">
       <a href="Home.dc.html" class="nav-brand" style="text-transform:uppercase;letter-spacing:0.02em;flex-shrink:0">Veloz<span style="color:var(--color-accent-700)">Autos</span></a>
       <div id="header-search" style="flex:1;max-width:480px">
         <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px" />
       </div>
       <nav id="header-nav" style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:var(--color-text);flex-shrink:0">
-        <a href="#" style="color:inherit;display:flex;align-items:center;gap:4px">Categorías
+        <a href="Catalogo.dc.html" style="color:inherit;display:flex;align-items:center;gap:4px">Categorías
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
         </a>
         <a href="Catalogo.dc.html" style="color:var(--color-accent-700)">Vehículos</a>
         <a href="Home.dc.html#repuestos" style="color:inherit">Repuestos</a>
-        <a href="#" style="color:inherit">Financiación</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
       </nav>
       <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
         <button class="btn btn-icon" aria-label="Favoritos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
@@ -46,7 +61,19 @@
           <span style="position:absolute;top:2px;right:2px;width:15px;height:15px;background:var(--color-accent);color:var(--color-bg);font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center">2</span>
         </div>
         <button class="btn btn-icon" aria-label="Perfil"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <label for="mobile-menu-toggle" id="mobile-menu-btn" class="btn btn-icon" aria-label="Menú" style="display:none;cursor:pointer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </label>
       </div>
+    </div>
+    <div id="mobile-panel" style="display:none;flex-direction:column;gap:18px;padding:20px 24px 28px;border-top:1px solid var(--color-divider)">
+      <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px" />
+      <nav style="display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:600;color:var(--color-text)">
+        <a href="Catalogo.dc.html" style="color:inherit">Categorías</a>
+        <a href="Catalogo.dc.html" style="color:var(--color-accent-700)">Vehículos</a>
+        <a href="Home.dc.html#repuestos" style="color:inherit">Repuestos</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
+      </nav>
     </div>
   </header>
 
@@ -291,11 +318,11 @@
         <div>
           <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Ayuda</div>
           <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
-            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
+            <a href="Ayuda.dc.html#faq" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
+            <a href="Financiacion.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
+            <a href="Ayuda.dc.html#garantias" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
+            <a href="Ayuda.dc.html#envios" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
+            <a href="Ayuda.dc.html#terminos" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
           </div>
         </div>
         <div>
