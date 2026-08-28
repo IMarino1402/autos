@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repuestos — Veloz Autos</title>
+<meta name="description" content="Repuestos originales y homologados para tu auto: frenos, transmisión, suspensión, eléctrico y motor, con envíos a todo el país.">
+<meta name="theme-color" content="#416180">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Veloz Autos">
+<meta property="og:title" content="Repuestos — Veloz Autos">
+<meta property="og:description" content="Repuestos originales y homologados para tu auto, con envíos a todo el país.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Brake_pads.JPG/960px-Brake_pads.JPG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23416180'/%3E%3Ctext x='16' y='23' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='20' fill='%23f2f2f3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/industry-c6154931-706e-40b9-b783-1d4198514476/styles.css" />
+  <script src="_ds/industry-c6154931-706e-40b9-b783-1d4198514476/_ds_bundle.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    a { color: var(--color-accent-700); text-decoration: none; }
+    a:hover { color: var(--color-accent-900); }
+    @media (max-width: 1000px) {
+      #header-search, #header-nav { display: none !important; }
+      #mobile-menu-btn { display: flex !important; }
+      #mobile-menu-toggle:checked ~ #mobile-panel { display: flex !important; }
+    }
+    @media (max-width: 1100px) { #rep-grid { grid-template-columns: repeat(3,1fr) !important; } }
+    @media (max-width: 860px) { #repuestos-layout { grid-template-columns: 1fr !important; } #rep-grid { grid-template-columns: repeat(2,1fr) !important; } #footer-grid { grid-template-columns: 1fr 1fr !important; } section, header > div, footer > div { padding-left: 24px !important; padding-right: 24px !important; } }
+    @media (max-width: 560px) { #footer-grid { grid-template-columns: 1fr !important; } #rep-grid { grid-template-columns: 1fr 1fr !important; } }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="background:var(--color-bg);min-height:100vh">
+
+  <!-- HEADER -->
+  <header style="position:sticky;top:0;z-index:50;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+    <input type="checkbox" id="mobile-menu-toggle" style="display:none">
+    <div id="header-row" style="max-width:1440px;margin:0 auto;padding:0 48px;height:72px;display:flex;align-items:center;gap:32px">
+      <a href="Home.dc.html" class="nav-brand" style="text-transform:uppercase;letter-spacing:0.02em;flex-shrink:0">Veloz<span style="color:var(--color-accent-700)">Autos</span></a>
+      <div id="header-search" style="flex:1;max-width:480px">
+        <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px" />
+      </div>
+      <nav id="header-nav" style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:var(--color-text);flex-shrink:0">
+        <a href="Catalogo.dc.html" style="color:inherit;display:flex;align-items:center;gap:4px">Categorías
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <a href="Catalogo.dc.html" style="color:inherit">Vehículos</a>
+        <a href="Repuestos.dc.html" style="color:var(--color-accent-700)">Repuestos</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+        <button class="btn btn-icon" aria-label="Favoritos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+        <div style="position:relative">
+          <button class="btn btn-icon" aria-label="Carrito"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></button>
+          <span style="position:absolute;top:2px;right:2px;width:15px;height:15px;background:var(--color-accent);color:var(--color-bg);font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center">2</span>
+        </div>
+        <button class="btn btn-icon" aria-label="Perfil"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg></button>
+        <label for="mobile-menu-toggle" id="mobile-menu-btn" class="btn btn-icon" aria-label="Menú" style="display:none;cursor:pointer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </label>
+      </div>
+    </div>
+    <div id="mobile-panel" style="display:none;flex-direction:column;gap:18px;padding:20px 24px 28px;border-top:1px solid var(--color-divider)">
+      <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px" />
+      <nav style="display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:600;color:var(--color-text)">
+        <a href="Catalogo.dc.html" style="color:inherit">Categorías</a>
+        <a href="Catalogo.dc.html" style="color:inherit">Vehículos</a>
+        <a href="Repuestos.dc.html" style="color:var(--color-accent-700)">Repuestos</a>
+        <a href="Financiacion.dc.html" style="color:inherit">Financiación</a>
+      </nav>
+    </div>
+  </header>
+
+  <div style="max-width:1440px;margin:0 auto;padding:20px 48px 0">
+    <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 55%, transparent);display:flex;align-items:center;gap:6px">
+      <a href="Home.dc.html" style="color:inherit">Inicio</a><span>/</span><span style="color:var(--color-text);font-weight:600">Repuestos</span>
+    </div>
+  </div>
+
+  <div id="repuestos-layout" style="max-width:1440px;margin:0 auto;padding:16px 48px 64px;display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start">
+
+    <!-- FILTROS -->
+    <aside class="blueprint" style="padding:24px;position:sticky;top:92px">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+        <span style="font-weight:600;font-size:16px;font-family:var(--font-heading);text-transform:uppercase">Filtros</span>
+        <a href="#" class="btn btn-ghost" style="padding:0;font-size:13px">Limpiar</a>
+      </div>
+
+      <div style="margin-bottom:24px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Categoría</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="tag tag-accent">Todos</span>
+          <span class="tag tag-outline">Frenos</span>
+          <span class="tag tag-outline">Transmisión</span>
+          <span class="tag tag-outline">Suspensión</span>
+          <span class="tag tag-outline">Eléctrico</span>
+          <span class="tag tag-outline">Motor</span>
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Compatibilidad</div>
+        <input class="input" type="text" placeholder="Marca o modelo de tu auto" />
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Precio (US$)</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <input class="input" type="text" placeholder="Mín" />
+          <span style="color:color-mix(in srgb, var(--color-text) 50%, transparent)">–</span>
+          <input class="input" type="text" placeholder="Máx" />
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Disponibilidad</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+          <label class="radio"><input type="checkbox" checked="{{ true }}" /><span class="dot"></span>En stock</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Todos</label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RESULTADOS -->
+    <div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+        <div>
+          <h1 style="text-transform:uppercase;letter-spacing:0.01em;font-size:26px;margin:0 0 4px">Repuestos</h1>
+          <span style="font-size:14px;color:color-mix(in srgb, var(--color-text) 60%, transparent)">5 repuestos encontrados</span>
+        </div>
+        <button class="btn btn-secondary">Ordenar por: Relevancia
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+
+      <div id="rep-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px">
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:1/1;position:relative">
+            <image-slot id="rep-1" style="position:absolute;inset:0" shape="rect" placeholder="Pastillas de freno" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Brake_pads.JPG/960px-Brake_pads.JPG" credit="Foto: Amm105, Wikimedia Commons (CC BY-SA 3.0)" credit-href="https://commons.wikimedia.org/wiki/File:Brake_pads.JPG"></image-slot>
+          </div>
+          <div style="padding:14px">
+            <span class="tag tag-outline">Frenos</span>
+            <div style="font-weight:600;font-size:14px;margin:10px 0 4px;line-height:1.3">Pastillas de freno delanteras</div>
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Corolla, Yaris</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 68</div>
+            <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Pastillas%20de%20freno%20delanteras%20(US%24%2068)." target="_blank" rel="noopener">Consultar</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:1/1;position:relative">
+            <image-slot id="rep-2" style="position:absolute;inset:0" shape="rect" placeholder="Kit de embrague" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Clutch-c.jpg/960px-Clutch-c.jpg" credit="Foto: Kolossos, Wikimedia Commons (CC BY-SA 3.0)" credit-href="https://commons.wikimedia.org/wiki/File:Clutch-c.jpg"></image-slot>
+          </div>
+          <div style="padding:14px">
+            <span class="tag tag-outline">Transmisión</span>
+            <div style="font-weight:600;font-size:14px;margin:10px 0 4px;line-height:1.3">Kit de embrague completo</div>
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Gol, Voyage</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 210</div>
+            <span class="tag tag-neutral" style="margin-bottom:14px">Últimas unidades</span>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Kit%20de%20embrague%20completo%20(US%24%20210)." target="_blank" rel="noopener">Consultar</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:1/1;position:relative">
+            <image-slot id="rep-3" style="position:absolute;inset:0" shape="rect" placeholder="Amortiguadores" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/2010_09_27_Hannover_163704_%288600804474%29.jpg/960px-2010_09_27_Hannover_163704_%288600804474%29.jpg" credit="Foto: Norbert Schnitzler, Wikimedia Commons (CC BY-SA 2.0)" credit-href="https://commons.wikimedia.org/wiki/File:2010_09_27_Hannover_163704_(8600804474).jpg"></image-slot>
+          </div>
+          <div style="padding:14px">
+            <span class="tag tag-outline">Suspensión</span>
+            <div style="font-weight:600;font-size:14px;margin:10px 0 4px;line-height:1.3">Amortiguadores delanteros (par)</div>
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Onix, Prisma</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 145</div>
+            <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Amortiguadores%20delanteros%20-%20par%20(US%24%20145)." target="_blank" rel="noopener">Consultar</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:1/1;position:relative">
+            <image-slot id="rep-4" style="position:absolute;inset:0" shape="rect" placeholder="Batería 12V" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Lead-acid_automotive_battery%2C_55_Ah.jpg/960px-Lead-acid_automotive_battery%2C_55_Ah.jpg" credit="Foto: Cjp24, Wikimedia Commons (CC BY-SA 4.0)" credit-href="https://commons.wikimedia.org/wiki/File:Lead-acid_automotive_battery,_55_Ah.jpg"></image-slot>
+          </div>
+          <div style="padding:14px">
+            <span class="tag tag-outline">Eléctrico</span>
+            <div style="font-weight:600;font-size:14px;margin:10px 0 4px;line-height:1.3">Batería 12V 60Ah</div>
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con la mayoría de modelos</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 92</div>
+            <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Bater%C3%ADa%2012V%2060Ah%20(US%24%2092)." target="_blank" rel="noopener">Consultar</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:1/1;position:relative">
+            <image-slot id="rep-5" style="position:absolute;inset:0" shape="rect" placeholder="Filtro de aire" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Air_filter%2C_opel_astra%281%29.JPG/960px-Air_filter%2C_opel_astra%281%29.JPG" credit="Foto: Donar Reiskoffer, Wikimedia Commons (CC BY-SA 3.0)" credit-href="https://commons.wikimedia.org/wiki/File:Air_filter,_opel_astra(1).JPG"></image-slot>
+          </div>
+          <div style="padding:14px">
+            <span class="tag tag-outline">Motor</span>
+            <div style="font-weight:600;font-size:14px;margin:10px 0 4px;line-height:1.3">Filtro de aire de motor</div>
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 65%, transparent);margin-bottom:10px">Compatible con Ka, Fiesta</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;color:var(--color-accent-800);margin-bottom:6px">US$ 24</div>
+            <span class="tag tag-accent" style="margin-bottom:14px">En stock</span>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/5491155550198?text=Hola%2C%20quiero%20consultar%20por%3A%20Filtro%20de%20aire%20de%20motor%20(US%24%2024)." target="_blank" rel="noopener">Consultar</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="border-top:1px solid var(--color-divider);padding:48px 48px 24px">
+    <div style="max-width:1440px;margin:0 auto">
+      <div id="footer-grid" style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;margin-bottom:40px">
+        <div>
+          <div class="nav-brand" style="text-transform:uppercase;margin-bottom:12px">Veloz<span style="color:var(--color-accent-700)">Autos</span></div>
+          <p style="font-size:14px;line-height:1.6;color:color-mix(in srgb, var(--color-text) 70%, transparent);max-width:280px;margin:0 0 20px">Vehículos y repuestos verificados, con acompañamiento en cada paso de tu compra.</p>
+          <div style="display:flex;gap:8px">
+            <a href="#" class="btn btn-icon" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="0"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18.9 3H22l-7 8 8.2 10h-6.4l-5-6.5L5 21H2l7.5-8.6L1.7 3h6.5l4.5 5.9Z"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="0"/><path d="M10 15V9l6 3Z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Categorías</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Autos nuevos</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Autos usados</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">SUVs</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Pickups</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Deportivos</a>
+            <a href="Repuestos.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Repuestos</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Ayuda</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+            <a href="Ayuda.dc.html#faq" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
+            <a href="Financiacion.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
+            <a href="Ayuda.dc.html#garantias" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
+            <a href="Ayuda.dc.html#envios" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
+            <a href="Ayuda.dc.html#terminos" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Contacto</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:color-mix(in srgb, var(--color-text) 78%, transparent)">
+            <div>Av. Libertador 4520, Buenos Aires</div>
+            <div>+54 9 11 5555-0198</div>
+            <div>hola@velozautos.com</div>
+            <div>Lun a sáb, 9 a 19 h</div>
+          </div>
+        </div>
+      </div>
+      <div style="border-top:1px solid var(--color-divider);padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
+        <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 60%, transparent)">© 2026 Veloz Autos. Todos los derechos reservados.</div>
+        <div style="display:flex;gap:8px">
+          <span class="tag tag-neutral">Visa</span>
+          <span class="tag tag-neutral">Mastercard</span>
+          <span class="tag tag-neutral">Transferencia</span>
+          <span class="tag tag-neutral">Efectivo</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+</body>
+</html>
