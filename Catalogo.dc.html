@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/industry-c6154931-706e-40b9-b783-1d4198514476/styles.css" />
+  <script src="_ds/industry-c6154931-706e-40b9-b783-1d4198514476/_ds_bundle.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    a { color: var(--color-accent-700); text-decoration: none; }
+    a:hover { color: var(--color-accent-900); }
+    @media (max-width: 1000px) { #header-search, #header-nav { display: none !important; } }
+    @media (max-width: 1100px) { #cat-veh-grid { grid-template-columns: repeat(2,1fr) !important; } }
+    @media (max-width: 860px) { #catalogo-layout { grid-template-columns: 1fr !important; } #cat-veh-grid { grid-template-columns: 1fr !important; } #footer-grid { grid-template-columns: 1fr 1fr !important; } section, header > div, footer > div { padding-left: 24px !important; padding-right: 24px !important; } }
+    @media (max-width: 560px) { #footer-grid { grid-template-columns: 1fr !important; } }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="background:var(--color-bg);min-height:100vh">
+
+  <!-- HEADER -->
+  <header style="position:sticky;top:0;z-index:50;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+    <div id="header-row" style="max-width:1440px;margin:0 auto;padding:0 48px;height:72px;display:flex;align-items:center;gap:32px">
+      <a href="Home.dc.html" class="nav-brand" style="text-transform:uppercase;letter-spacing:0.02em;flex-shrink:0">Veloz<span style="color:var(--color-accent-700)">Autos</span></a>
+      <div id="header-search" style="flex:1;max-width:480px">
+        <input class="input" type="text" placeholder="Buscar marca, modelo o repuesto..." style="min-height:40px" />
+      </div>
+      <nav id="header-nav" style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600;color:var(--color-text);flex-shrink:0">
+        <a href="#" style="color:inherit;display:flex;align-items:center;gap:4px">Categorías
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <a href="Catalogo.dc.html" style="color:var(--color-accent-700)">Vehículos</a>
+        <a href="Home.dc.html#repuestos" style="color:inherit">Repuestos</a>
+        <a href="#" style="color:inherit">Financiación</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+        <button class="btn btn-icon" aria-label="Favoritos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
+        <div style="position:relative">
+          <button class="btn btn-icon" aria-label="Carrito"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></button>
+          <span style="position:absolute;top:2px;right:2px;width:15px;height:15px;background:var(--color-accent);color:var(--color-bg);font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center">2</span>
+        </div>
+        <button class="btn btn-icon" aria-label="Perfil"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div style="max-width:1440px;margin:0 auto;padding:20px 48px 0">
+    <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 55%, transparent);display:flex;align-items:center;gap:6px">
+      <a href="Home.dc.html" style="color:inherit">Inicio</a><span>/</span><span style="color:var(--color-text);font-weight:600">Vehículos</span>
+    </div>
+  </div>
+
+  <div id="catalogo-layout" style="max-width:1440px;margin:0 auto;padding:16px 48px 64px;display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start">
+
+    <!-- FILTROS -->
+    <aside class="blueprint" style="padding:24px;position:sticky;top:92px">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+        <span style="font-weight:600;font-size:16px;font-family:var(--font-heading);text-transform:uppercase">Filtros</span>
+        <a href="#" class="btn btn-ghost" style="padding:0;font-size:13px">Limpiar</a>
+      </div>
+
+      <div style="margin-bottom:24px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Categoría</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="tag tag-accent">Todos</span>
+          <span class="tag tag-outline">Nuevos</span>
+          <span class="tag tag-outline">Usados</span>
+          <span class="tag tag-outline">SUVs</span>
+          <span class="tag tag-outline">Pickups</span>
+          <span class="tag tag-outline">Deportivos</span>
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Marca</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+          <label class="radio"><input type="checkbox" checked="{{ true }}" /><span class="dot"></span>Toyota</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Volkswagen</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Ford</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Chevrolet</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Honda</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Renault</label>
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Precio (US$)</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <input class="input" type="text" placeholder="Mín" />
+          <span style="color:color-mix(in srgb, var(--color-text) 50%, transparent)">–</span>
+          <input class="input" type="text" placeholder="Máx" />
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Año</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <input class="input" type="text" placeholder="Desde" />
+          <span style="color:color-mix(in srgb, var(--color-text) 50%, transparent)">–</span>
+          <input class="input" type="text" placeholder="Hasta" />
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px;border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Transmisión</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Automática</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Manual</label>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--color-divider);padding-top:20px">
+        <div style="font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px">Combustible</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Nafta</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Diésel</label>
+          <label class="radio"><input type="checkbox" /><span class="dot"></span>Híbrido</label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RESULTADOS -->
+    <div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+        <div>
+          <h1 style="text-transform:uppercase;letter-spacing:0.01em;font-size:26px;margin:0 0 4px">Vehículos</h1>
+          <span style="font-size:14px;color:color-mix(in srgb, var(--color-text) 60%, transparent)">248 vehículos encontrados</span>
+        </div>
+        <button class="btn btn-secondary">Ordenar por: Relevancia
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+
+      <div id="cat-veh-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:40px">
+
+        <div class="blueprint">
+          <div style="position:relative">
+            <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-1" style="position:absolute;inset:0" shape="rect" placeholder="Toyota Corolla XEI 2022"></image-slot></div>
+            <span class="tag tag-accent" style="position:absolute;top:10px;left:10px">Único dueño</span>
+          </div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Toyota</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Corolla XEI 2022</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2022 · 32.000 km · Nafta · Automática</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 19.800</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div style="position:relative">
+            <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-2" style="position:absolute;inset:0" shape="rect" placeholder="Volkswagen T-Cross Highline 2023"></image-slot></div>
+            <span class="tag tag-accent" style="position:absolute;top:10px;left:10px">Certificado</span>
+          </div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Volkswagen</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">T-Cross Highline 2023</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2023 · 18.500 km · Nafta · Automática</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 24.300</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-3" style="position:absolute;inset:0" shape="rect" placeholder="Ford Ranger XLT 2021"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Ford</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Ranger XLT 2021</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2021 · 45.200 km · Diésel · Manual</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 28.900</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-4" style="position:absolute;inset:0" shape="rect" placeholder="Chevrolet Cruze LTZ 2020"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Chevrolet</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Cruze LTZ 2020</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2020 · 58.000 km · Nafta · Automática</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 15.400</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div style="position:relative">
+            <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-5" style="position:absolute;inset:0" shape="rect" placeholder="Honda CR-V EXL 2022"></image-slot></div>
+            <span class="tag tag-accent" style="position:absolute;top:10px;left:10px">Certificado</span>
+          </div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Honda</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">CR-V EXL 2022</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2022 · 27.300 km · Nafta · Automática</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 31.200</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-6" style="position:absolute;inset:0" shape="rect" placeholder="Renault Kangoo Confort 2019"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Renault</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Kangoo Confort 2019</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2019 · 71.000 km · Nafta · Manual</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 11.900</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-7" style="position:absolute;inset:0" shape="rect" placeholder="Peugeot 208 Allure 2023"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Peugeot</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">208 Allure 2023</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2023 · 9.800 km · Nafta · Manual</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 17.600</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-8" style="position:absolute;inset:0" shape="rect" placeholder="Jeep Compass Longitude 2021"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Jeep</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Compass Longitude 2021</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2021 · 39.400 km · Nafta · Automática</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 26.700</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+        <div class="blueprint">
+          <div class="duotone" style="width:100%;aspect-ratio:4/3;position:relative"><image-slot id="cveh-9" style="position:absolute;inset:0" shape="rect" placeholder="Fiat Cronos Drive 2022"></image-slot></div>
+          <div style="padding:18px">
+            <div style="font-size:12px;color:color-mix(in srgb, var(--color-text) 60%, transparent);font-weight:600;text-transform:uppercase">Fiat</div>
+            <div style="font-family:var(--font-heading);font-size:18px;font-weight:600;margin:2px 0 10px;text-transform:uppercase">Cronos Drive 2022</div>
+            <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 75%, transparent);margin-bottom:14px">2022 · 21.900 km · Nafta · Manual</div>
+            <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:var(--color-accent-800);margin-bottom:14px">US$ 14.200</div>
+            <a href="Detalle.dc.html" class="btn btn-primary btn-block" style="margin-top:0">Ver detalle</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PAGINACION -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:8px">
+        <button class="btn btn-secondary btn-icon" disabled="{{ true }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <button class="btn btn-primary btn-icon">1</button>
+        <button class="btn btn-secondary btn-icon">2</button>
+        <button class="btn btn-secondary btn-icon">3</button>
+        <span style="color:color-mix(in srgb, var(--color-text) 50%, transparent);font-size:14px;padding:0 4px">…</span>
+        <button class="btn btn-secondary btn-icon">28</button>
+        <button class="btn btn-secondary btn-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="border-top:1px solid var(--color-divider);padding:48px 48px 24px">
+    <div style="max-width:1440px;margin:0 auto">
+      <div id="footer-grid" style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;margin-bottom:40px">
+        <div>
+          <div class="nav-brand" style="text-transform:uppercase;margin-bottom:12px">Veloz<span style="color:var(--color-accent-700)">Autos</span></div>
+          <p style="font-size:14px;line-height:1.6;color:color-mix(in srgb, var(--color-text) 70%, transparent);max-width:280px;margin:0 0 20px">Vehículos y repuestos verificados, con acompañamiento en cada paso de tu compra.</p>
+          <div style="display:flex;gap:8px">
+            <a href="#" class="btn btn-icon" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="0"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18.9 3H22l-7 8 8.2 10h-6.4l-5-6.5L5 21H2l7.5-8.6L1.7 3h6.5l4.5 5.9Z"/></svg></a>
+            <a href="#" class="btn btn-icon" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="0"/><path d="M10 15V9l6 3Z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Categorías</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Autos nuevos</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Autos usados</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">SUVs</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Pickups</a>
+            <a href="Catalogo.dc.html" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Deportivos</a>
+            <a href="Home.dc.html#repuestos" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Repuestos</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Ayuda</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Preguntas frecuentes</a>
+            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Financiación</a>
+            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Garantías</a>
+            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Envíos</a>
+            <a href="#" style="color:color-mix(in srgb, var(--color-text) 78%, transparent)">Términos y condiciones</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:16px">Contacto</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:color-mix(in srgb, var(--color-text) 78%, transparent)">
+            <div>Av. Libertador 4520, Buenos Aires</div>
+            <div>+54 9 11 5555-0198</div>
+            <div>hola@velozautos.com</div>
+            <div>Lun a sáb, 9 a 19 h</div>
+          </div>
+        </div>
+      </div>
+      <div style="border-top:1px solid var(--color-divider);padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
+        <div style="font-size:13px;color:color-mix(in srgb, var(--color-text) 60%, transparent)">© 2026 Veloz Autos. Todos los derechos reservados.</div>
+        <div style="display:flex;gap:8px">
+          <span class="tag tag-neutral">Visa</span>
+          <span class="tag tag-neutral">Mastercard</span>
+          <span class="tag tag-neutral">Transferencia</span>
+          <span class="tag tag-neutral">Efectivo</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+</body>
+</html>
